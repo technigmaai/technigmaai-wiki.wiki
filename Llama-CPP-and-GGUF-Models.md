@@ -40,4 +40,5 @@
   -ngl 99 --flash-attn --no-mmap --mlock --swa-full
   --reasoning-budget -1 --reasoning-format none`
 
-[Qwen3 2507](https://docs.unsloth.ai/basics/qwen3-2507)
+## Citations
+[Qwen3 2507 (https://docs.unsloth.ai/basics/qwen3-2507)](https://docs.unsloth.ai/basics/qwen3-2507)
