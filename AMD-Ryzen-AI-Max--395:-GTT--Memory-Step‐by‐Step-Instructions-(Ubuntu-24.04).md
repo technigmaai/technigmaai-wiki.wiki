@@ -1,4 +1,8 @@
+## Overview
+
 This guide provides step-by-step instructions for editing AMD Ryzen AI Max 395 GTT memory settings on Ubuntu 24.04. It explains how to set VRAM to 512MB, disable IOMMU, and adjust GRUB boot parameters so that the AMDGPU driver can reserve up to 128GB of system memory for GPU-related workloads. While the Ryzen AI Max 395 includes integrated AI acceleration, this tweak specifically targets its GPU memory management (GTT), allowing memory-hungry tasks such as large AI models to use more shared RAM and avoid out-of-memory issues.
+
+---
 
 ### **1. Set VRAM to 512MB and Disable IOMMU in BIOS**
 
