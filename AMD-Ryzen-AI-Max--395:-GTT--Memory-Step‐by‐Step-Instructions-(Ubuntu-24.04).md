@@ -1,4 +1,4 @@
-# **1. Set VRAM to 512MB and Disable IOMMU in BIOS**
+### **1. Set VRAM to 512MB and Disable IOMMU in BIOS**
 
 
 1. Reboot your computer and enter the BIOS/UEFI setup (usually via Del, F2, or Esc during startup).
@@ -10,7 +10,7 @@
 
 ---
 
-# **2. Edit GRUB to Add Kernel Boot Options**
+### **2. Edit GRUB to Add Kernel Boot Options**
 
 Open a terminal and run:
 
@@ -31,7 +31,6 @@ GRUB_CMDLINE_LINUX_DEFAULT="quiet splash amd_iommu=off amdgpu.gttsize=131072 ttm
 ```
 
 
-# ## ### 
 Explanation of parameters:
 
 * amd_iommu=off – disables AMD IOMMU to reduce latency
@@ -42,7 +41,7 @@ Explanation of parameters:
 
 ---
 
-# **3. Update GRUB and Reboot**
+### **3. Update GRUB and Reboot**
 
 Run:
 
@@ -59,7 +58,7 @@ sudo reboot
 
 ---
 
-# **4. Verify Settings After Boot**
+### **4. Verify Settings After Boot**
 
 After reboot, verify kernel params were applied:
 
@@ -91,6 +90,6 @@ sudo cat /sys/module/amdgpu/parameters/ttm_pages_limit # I don't have in in Ubun
 
 ---
 
-# **5. You're Done!**
+### **5. You're Done!**
 
 You should now have **access to full 128GB of system memory** for your GPU via GTT, while keeping it shared with the CPU when needed — no more 96GB ceiling.
