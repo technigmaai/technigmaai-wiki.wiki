@@ -1,1 +1,1 @@
-Welcome to the amd-ryzen-ai-max-plus-395 wiki!
+Welcome to the Technigma AI wiki!
