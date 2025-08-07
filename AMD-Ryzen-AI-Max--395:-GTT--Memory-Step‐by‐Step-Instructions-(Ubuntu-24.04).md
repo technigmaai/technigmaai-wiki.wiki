@@ -33,7 +33,7 @@ GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
 Modify it to include:
 
 ```bash
-GRUB_CMDLINE_LINUX_DEFAULT="quiet splash amd_iommu=off amdgpu.gttsize=131072 ttm.pages_limit=335544321"
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash amd_iommu=off amdgpu.gttsize=131072 ttm.pages_limit=33554432"
 ```
 
 
@@ -41,7 +41,7 @@ Explanation of parameters:
 
 * amd_iommu=off – disables AMD IOMMU to reduce latency
 * amdgpu.gttsize=131072 – increases GTT memory size to 128GB
-* ttm.pages_limit=335544321 – sets the page limit to support large memory pool
+* ttm.pages_limit=33554432 – sets the page limit to support large memory pool
 
 
 
