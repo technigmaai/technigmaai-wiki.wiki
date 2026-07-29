@@ -1,5 +1,3 @@
-# 2-node DGX Spark Pure Man Cluster
-
 Reusable runbook for a temporary **2-node DGX Spark / GX10 cluster** using the **10GbE RJ-45 NIC** instead of the CX-7/QSFP cable.
 
 This is for validation, Ray/vLLM testing, and temporary two-node serving. It is **not** the final NVIDIA-supported high-bandwidth Spark Stacking interconnect. When the CX-7/QSFP cable arrives, redo the interconnect using the official CX-7 path.
