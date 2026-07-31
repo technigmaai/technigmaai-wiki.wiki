@@ -90,7 +90,7 @@ You may also inspect the AMD GPU driver settings via:
 
 ```bash
 sudo cat /sys/module/amdgpu/parameters/gttsize
-sudo cat /sys/module/amdgpu/parameters/ttm_pages_limit # I don't have in in Ubuntu 24.04
+sudo cat /sys/module/ttm/parameters/pages_limit
 ```
 
 
